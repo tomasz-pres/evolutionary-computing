@@ -1,0 +1,201 @@
+instance,method,run,value,time_us,iters
+TSPA,"HEA, operator 1, with LS",0,71484,712754,5428
+TSPA,"HEA, operator 1, with LS",1,71818,712787,4465
+TSPA,"HEA, operator 1, with LS",2,71698,712706,4689
+TSPA,"HEA, operator 1, with LS",3,71777,712688,5478
+TSPA,"HEA, operator 1, with LS",4,71513,712692,6282
+TSPA,"HEA, operator 1, with LS",5,71612,712722,5010
+TSPA,"HEA, operator 1, with LS",6,71484,712725,5958
+TSPA,"HEA, operator 1, with LS",7,71484,712792,5386
+TSPA,"HEA, operator 1, with LS",8,71502,712731,5549
+TSPA,"HEA, operator 1, with LS",9,71620,712785,5234
+TSPA,"HEA, operator 1, with LS",10,71484,712761,5967
+TSPA,"HEA, operator 1, with LS",11,71784,712802,5706
+TSPA,"HEA, operator 1, with LS",12,71484,712688,5695
+TSPA,"HEA, operator 1, with LS",13,71612,712795,5241
+TSPA,"HEA, operator 1, with LS",14,71670,712685,5536
+TSPA,"HEA, operator 1, with LS",15,71513,712687,5824
+TSPA,"HEA, operator 1, with LS",16,71484,712678,5274
+TSPA,"HEA, operator 1, with LS",17,71554,712752,5629
+TSPA,"HEA, operator 1, with LS",18,71503,712693,5122
+TSPA,"HEA, operator 1, with LS",19,71811,712677,5620
+TSPA,"HEA, operator 2, with LS",0,72555,712728,5820
+TSPA,"HEA, operator 2, with LS",1,73039,712685,5534
+TSPA,"HEA, operator 2, with LS",2,72817,712705,5361
+TSPA,"HEA, operator 2, with LS",3,72558,712779,5634
+TSPA,"HEA, operator 2, with LS",4,72365,712678,6138
+TSPA,"HEA, operator 2, with LS",5,72332,712697,5773
+TSPA,"HEA, operator 2, with LS",6,72390,712702,5577
+TSPA,"HEA, operator 2, with LS",7,72696,712721,6023
+TSPA,"HEA, operator 2, with LS",8,72299,712688,5149
+TSPA,"HEA, operator 2, with LS",9,72535,712694,5787
+TSPA,"HEA, operator 2, with LS",10,72595,712759,5834
+TSPA,"HEA, operator 2, with LS",11,72692,712746,5842
+TSPA,"HEA, operator 2, with LS",12,72327,712748,5515
+TSPA,"HEA, operator 2, with LS",13,72745,712810,5813
+TSPA,"HEA, operator 2, with LS",14,72123,712777,5723
+TSPA,"HEA, operator 2, with LS",15,72970,712710,5593
+TSPA,"HEA, operator 2, with LS",16,72647,712713,5754
+TSPA,"HEA, operator 2, with LS",17,72457,712757,5740
+TSPA,"HEA, operator 2, with LS",18,72708,712750,5790
+TSPA,"HEA, operator 2, with LS",19,72261,712745,5911
+TSPA,"HEA, operator 2, without LS",0,72505,712703,11117
+TSPA,"HEA, operator 2, without LS",1,72861,712732,12136
+TSPA,"HEA, operator 2, without LS",2,73086,712686,12242
+TSPA,"HEA, operator 2, without LS",3,72742,712758,10868
+TSPA,"HEA, operator 2, without LS",4,72683,712686,10572
+TSPA,"HEA, operator 2, without LS",5,72543,712697,11064
+TSPA,"HEA, operator 2, without LS",6,72681,712706,12859
+TSPA,"HEA, operator 2, without LS",7,72822,712732,13100
+TSPA,"HEA, operator 2, without LS",8,72852,712690,12356
+TSPA,"HEA, operator 2, without LS",9,72640,712719,11958
+TSPA,"HEA, operator 2, without LS",10,72485,712701,11713
+TSPA,"HEA, operator 2, without LS",11,72999,712750,11734
+TSPA,"HEA, operator 2, without LS",12,72410,712724,11559
+TSPA,"HEA, operator 2, without LS",13,72187,712709,12072
+TSPA,"HEA, operator 2, without LS",14,73287,712719,11064
+TSPA,"HEA, operator 2, without LS",15,72538,712705,10916
+TSPA,"HEA, operator 2, without LS",16,72967,712691,12429
+TSPA,"HEA, operator 2, without LS",17,72507,712677,13035
+TSPA,"HEA, operator 2, without LS",18,72737,712677,14630
+TSPA,"HEA, operator 2, without LS",19,72991,712714,12528
+TSPA,"HEA, operator 2 + 20% random removal, with LS",0,72021,712828,3939
+TSPA,"HEA, operator 2 + 20% random removal, with LS",1,71673,712772,4242
+TSPA,"HEA, operator 2 + 20% random removal, with LS",2,71650,712816,4313
+TSPA,"HEA, operator 2 + 20% random removal, with LS",3,71679,712754,4233
+TSPA,"HEA, operator 2 + 20% random removal, with LS",4,71635,712803,4291
+TSPA,"HEA, operator 2 + 20% random removal, with LS",5,72047,712736,4212
+TSPA,"HEA, operator 2 + 20% random removal, with LS",6,72217,712707,4330
+TSPA,"HEA, operator 2 + 20% random removal, with LS",7,71649,712818,4197
+TSPA,"HEA, operator 2 + 20% random removal, with LS",8,71714,712721,4091
+TSPA,"HEA, operator 2 + 20% random removal, with LS",9,71649,712776,4244
+TSPA,"HEA, operator 2 + 20% random removal, with LS",10,71703,712812,4154
+TSPA,"HEA, operator 2 + 20% random removal, with LS",11,71619,712803,4136
+TSPA,"HEA, operator 2 + 20% random removal, with LS",12,71966,712732,4160
+TSPA,"HEA, operator 2 + 20% random removal, with LS",13,71684,712741,4290
+TSPA,"HEA, operator 2 + 20% random removal, with LS",14,71634,712812,4151
+TSPA,"HEA, operator 2 + 20% random removal, with LS",15,72090,712695,4301
+TSPA,"HEA, operator 2 + 20% random removal, with LS",16,71697,712691,3702
+TSPA,"HEA, operator 2 + 20% random removal, with LS",17,71888,712791,4220
+TSPA,"HEA, operator 2 + 20% random removal, with LS",18,71650,712776,4165
+TSPA,"HEA, operator 2 + 20% random removal, with LS",19,71687,712687,4410
+TSPA,"HEA, operator 2 + 20% random removal, without LS",0,71704,712733,7002
+TSPA,"HEA, operator 2 + 20% random removal, without LS",1,71863,712688,7239
+TSPA,"HEA, operator 2 + 20% random removal, without LS",2,72557,712739,6584
+TSPA,"HEA, operator 2 + 20% random removal, without LS",3,71703,712774,7144
+TSPA,"HEA, operator 2 + 20% random removal, without LS",4,71848,712731,7144
+TSPA,"HEA, operator 2 + 20% random removal, without LS",5,72008,712698,7281
+TSPA,"HEA, operator 2 + 20% random removal, without LS",6,71945,712751,6706
+TSPA,"HEA, operator 2 + 20% random removal, without LS",7,71703,712684,6549
+TSPA,"HEA, operator 2 + 20% random removal, without LS",8,71931,712723,7049
+TSPA,"HEA, operator 2 + 20% random removal, without LS",9,71986,712707,6766
+TSPA,"HEA, operator 2 + 20% random removal, without LS",10,71986,712751,6568
+TSPA,"HEA, operator 2 + 20% random removal, without LS",11,71643,712721,6991
+TSPA,"HEA, operator 2 + 20% random removal, without LS",12,71881,712700,6644
+TSPA,"HEA, operator 2 + 20% random removal, without LS",13,71619,712720,7106
+TSPA,"HEA, operator 2 + 20% random removal, without LS",14,71703,712686,7101
+TSPA,"HEA, operator 2 + 20% random removal, without LS",15,71635,712769,6948
+TSPA,"HEA, operator 2 + 20% random removal, without LS",16,71714,712703,7152
+TSPA,"HEA, operator 2 + 20% random removal, without LS",17,71736,712700,7168
+TSPA,"HEA, operator 2 + 20% random removal, without LS",18,71704,712730,7171
+TSPA,"HEA, operator 2 + 20% random removal, without LS",19,71715,712763,7167
+TSPB,"HEA, operator 1, with LS",0,48484,691658,5714
+TSPB,"HEA, operator 1, with LS",1,48295,691621,4774
+TSPB,"HEA, operator 1, with LS",2,48180,691581,4610
+TSPB,"HEA, operator 1, with LS",3,48503,691623,5734
+TSPB,"HEA, operator 1, with LS",4,48365,691635,5338
+TSPB,"HEA, operator 1, with LS",5,48314,691594,5830
+TSPB,"HEA, operator 1, with LS",6,48397,691604,5624
+TSPB,"HEA, operator 1, with LS",7,48474,691646,5723
+TSPB,"HEA, operator 1, with LS",8,48351,691600,5083
+TSPB,"HEA, operator 1, with LS",9,48529,691615,5206
+TSPB,"HEA, operator 1, with LS",10,48564,691651,5202
+TSPB,"HEA, operator 1, with LS",11,48461,691591,5664
+TSPB,"HEA, operator 1, with LS",12,48516,691577,5506
+TSPB,"HEA, operator 1, with LS",13,48481,691570,5778
+TSPB,"HEA, operator 1, with LS",14,48264,691636,6090
+TSPB,"HEA, operator 1, with LS",15,48352,691632,5644
+TSPB,"HEA, operator 1, with LS",16,48397,691620,4713
+TSPB,"HEA, operator 1, with LS",17,48594,691599,3531
+TSPB,"HEA, operator 1, with LS",18,48276,691635,4849
+TSPB,"HEA, operator 1, with LS",19,48431,691605,5885
+TSPB,"HEA, operator 2, with LS",0,49242,691620,4991
+TSPB,"HEA, operator 2, with LS",1,49150,691587,5522
+TSPB,"HEA, operator 2, with LS",2,48749,691655,5444
+TSPB,"HEA, operator 2, with LS",3,49558,691569,5695
+TSPB,"HEA, operator 2, with LS",4,48338,691606,5540
+TSPB,"HEA, operator 2, with LS",5,49306,691636,4276
+TSPB,"HEA, operator 2, with LS",6,48400,691650,5812
+TSPB,"HEA, operator 2, with LS",7,48762,691588,5964
+TSPB,"HEA, operator 2, with LS",8,48591,691705,5161
+TSPB,"HEA, operator 2, with LS",9,48470,691666,5938
+TSPB,"HEA, operator 2, with LS",10,48370,691655,5532
+TSPB,"HEA, operator 2, with LS",11,48895,691665,5164
+TSPB,"HEA, operator 2, with LS",12,48300,691635,4889
+TSPB,"HEA, operator 2, with LS",13,49300,691614,5700
+TSPB,"HEA, operator 2, with LS",14,48221,691629,6074
+TSPB,"HEA, operator 2, with LS",15,49041,691670,5994
+TSPB,"HEA, operator 2, with LS",16,49185,691634,5508
+TSPB,"HEA, operator 2, with LS",17,48825,691570,5281
+TSPB,"HEA, operator 2, with LS",18,48777,691622,4985
+TSPB,"HEA, operator 2, with LS",19,48770,691674,5827
+TSPB,"HEA, operator 2, without LS",0,48946,691580,11469
+TSPB,"HEA, operator 2, without LS",1,49140,691634,10433
+TSPB,"HEA, operator 2, without LS",2,49212,691596,10316
+TSPB,"HEA, operator 2, without LS",3,49002,691571,13857
+TSPB,"HEA, operator 2, without LS",4,49062,691586,9803
+TSPB,"HEA, operator 2, without LS",5,48790,691603,12156
+TSPB,"HEA, operator 2, without LS",6,49429,691592,9982
+TSPB,"HEA, operator 2, without LS",7,49334,691588,10918
+TSPB,"HEA, operator 2, without LS",8,49093,691590,10946
+TSPB,"HEA, operator 2, without LS",9,49189,691614,12757
+TSPB,"HEA, operator 2, without LS",10,48950,691600,12778
+TSPB,"HEA, operator 2, without LS",11,49678,691571,10037
+TSPB,"HEA, operator 2, without LS",12,48752,691589,9281
+TSPB,"HEA, operator 2, without LS",13,49062,691630,9945
+TSPB,"HEA, operator 2, without LS",14,49005,691632,8901
+TSPB,"HEA, operator 2, without LS",15,49571,691585,9994
+TSPB,"HEA, operator 2, without LS",16,49282,691579,10422
+TSPB,"HEA, operator 2, without LS",17,48916,691604,10704
+TSPB,"HEA, operator 2, without LS",18,48733,691579,10322
+TSPB,"HEA, operator 2, without LS",19,48956,691631,11885
+TSPB,"HEA, operator 2 + 20% random removal, with LS",0,48522,691676,4144
+TSPB,"HEA, operator 2 + 20% random removal, with LS",1,48620,691613,3800
+TSPB,"HEA, operator 2 + 20% random removal, with LS",2,48195,691701,3963
+TSPB,"HEA, operator 2 + 20% random removal, with LS",3,48262,691697,4120
+TSPB,"HEA, operator 2 + 20% random removal, with LS",4,48926,691670,3935
+TSPB,"HEA, operator 2 + 20% random removal, with LS",5,48817,691663,4067
+TSPB,"HEA, operator 2 + 20% random removal, with LS",6,48463,691578,4177
+TSPB,"HEA, operator 2 + 20% random removal, with LS",7,48439,691579,4085
+TSPB,"HEA, operator 2 + 20% random removal, with LS",8,48530,691609,3981
+TSPB,"HEA, operator 2 + 20% random removal, with LS",9,49073,691714,4012
+TSPB,"HEA, operator 2 + 20% random removal, with LS",10,48439,691684,4038
+TSPB,"HEA, operator 2 + 20% random removal, with LS",11,48449,691586,4013
+TSPB,"HEA, operator 2 + 20% random removal, with LS",12,48827,691661,3956
+TSPB,"HEA, operator 2 + 20% random removal, with LS",13,48207,691570,4057
+TSPB,"HEA, operator 2 + 20% random removal, with LS",14,48195,691630,3746
+TSPB,"HEA, operator 2 + 20% random removal, with LS",15,48789,691700,4051
+TSPB,"HEA, operator 2 + 20% random removal, with LS",16,48460,691613,4122
+TSPB,"HEA, operator 2 + 20% random removal, with LS",17,48592,691717,3982
+TSPB,"HEA, operator 2 + 20% random removal, with LS",18,48879,691629,4147
+TSPB,"HEA, operator 2 + 20% random removal, with LS",19,48449,691616,4189
+TSPB,"HEA, operator 2 + 20% random removal, without LS",0,48332,691622,6813
+TSPB,"HEA, operator 2 + 20% random removal, without LS",1,48586,691647,6779
+TSPB,"HEA, operator 2 + 20% random removal, without LS",2,48347,691610,6554
+TSPB,"HEA, operator 2 + 20% random removal, without LS",3,48667,691604,6430
+TSPB,"HEA, operator 2 + 20% random removal, without LS",4,48829,691621,6790
+TSPB,"HEA, operator 2 + 20% random removal, without LS",5,48469,691664,6727
+TSPB,"HEA, operator 2 + 20% random removal, without LS",6,48576,691644,6909
+TSPB,"HEA, operator 2 + 20% random removal, without LS",7,48509,691603,6929
+TSPB,"HEA, operator 2 + 20% random removal, without LS",8,48586,691642,7064
+TSPB,"HEA, operator 2 + 20% random removal, without LS",9,48237,691656,6506
+TSPB,"HEA, operator 2 + 20% random removal, without LS",10,48592,691579,6372
+TSPB,"HEA, operator 2 + 20% random removal, without LS",11,48667,691612,6937
+TSPB,"HEA, operator 2 + 20% random removal, without LS",12,48535,691592,6881
+TSPB,"HEA, operator 2 + 20% random removal, without LS",13,48953,691610,6633
+TSPB,"HEA, operator 2 + 20% random removal, without LS",14,48648,691587,7138
+TSPB,"HEA, operator 2 + 20% random removal, without LS",15,49019,691657,6650
+TSPB,"HEA, operator 2 + 20% random removal, without LS",16,49076,691626,7056
+TSPB,"HEA, operator 2 + 20% random removal, without LS",17,48492,691591,6605
+TSPB,"HEA, operator 2 + 20% random removal, without LS",18,48586,691634,6925
+TSPB,"HEA, operator 2 + 20% random removal, without LS",19,48745,691598,7188
